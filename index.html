@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flora: plants of Ghana in photographs</title>
+<meta name="description" content="Photographs of plants common in Ghana, taken in Ghana. Choose a plant to see its collection.">
+<meta property="og:title" content="Flora: plants of Ghana in photographs">
+<meta property="og:image" content="images/cocoa/cover.webp">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">Flora</a>
+  <nav><a href="#about">About the photos</a></nav>
+</div></header>
+
+<main class="wrap">
+  <div class="intro">
+    <h1>Plants of Ghana</h1>
+    <p>Trees, crops and flowers you will find across the country, photographed where they grow. Choose a plant to see its collection.</p>
+  </div>
+  <div class="controls">
+    <input id="search" type="search" placeholder="Search by name" aria-label="Search plants">
+    <div id="filters" role="group" aria-label="Filter by type"></div>
+  </div>
+  <ul class="grid" id="grid"></ul>
+  <p id="empty" role="status" hidden>No plants match your search.</p>
+  <noscript><p>Please turn on JavaScript to see the plant collection.</p></noscript>
+</main>
+
+<footer id="about"><div class="wrap">
+  <p>Every picture on this site is a real photograph taken in Ghana and shared by its photographer on <a href="https://www.inaturalist.org">iNaturalist</a> under a Creative Commons licence. Pictures have been resized and some have been cropped. Each photographer is credited on the plant’s page.</p>
+</div></footer>
+
+<script src="js/plants.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

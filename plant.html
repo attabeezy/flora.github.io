@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flora: plants of Ghana in photographs</title>
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">Flora</a>
+  <nav><a href="index.html#about">About the photos</a></nav>
+</div></header>
+
+<main class="wrap">
+  <a class="back" href="index.html">← All plants</a>
+  <div id="missing" hidden>
+    <h1>Plant not found</h1>
+    <p>This plant is not in the collection.</p>
+  </div>
+  <div id="page" hidden>
+    <div class="plant">
+      <div>
+        <h1 id="name"></h1>
+        <p class="latin" id="latin"></p>
+        <p class="local" id="local"></p>
+      </div>
+      <p class="about" id="about"></p>
+    </div>
+    <div class="gallery" id="gallery"></div>
+    <section class="credits">
+      <h2>Photo credits</h2>
+      <ol id="credits"></ol>
+    </section>
+    <nav class="pager" id="pager" aria-label="More plants"></nav>
+  </div>
+  <noscript><p>Please turn on JavaScript to see the photographs.</p></noscript>
+</main>
+
+<dialog id="viewer" aria-label="Photo viewer">
+  <div id="full"></div>
+  <div class="bar">
+    <p id="caption" aria-live="polite"></p>
+    <div class="nav">
+      <button id="prev">Previous</button>
+      <button id="next">Next</button>
+      <button id="close">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<footer><div class="wrap"><p>Flora: plants of Ghana in photographs</p></div></footer>
+
+<script src="js/plants.js"></script>
+<script src="js/plant.js"></script>
+</body>
+</html>
